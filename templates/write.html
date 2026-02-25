@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>write</title>
+<style>
+</style>
+</head>
+<body>
+
+<ul>
+
+{% if g.is_logged_in %}
+    <li><a >欢迎 {{ name }}</a></li>
+{% else %}
+    <li><a href="login">快登录</a></li>
+{% endif %}
+  <li><a class="active" href="/">主页</a></li>
+<li><a class="read" href="/read">文章</a></li>
+<li><a class="read" href="/add">管理</a></li>
+<div class="dropdown">
+
+    <div class="dropdown-content">
+            <a href="write" id="write" style="display:none;">写</a>
+        {% if g.is_logged_in %}
+        <a href="logout">登出</a>
+        {% endif %}
+
+    </div>
+</div>
+</ul>
+</body>
+<form id="articleForm">
+<label for="name">标题:</label>
+    <input type="text" id="title" name="title" placeholder="请输入标题" style="width: 300px;" required >
+</form>>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CKEditor 示例</title>
+    <script src="https://cdn.ckeditor.com/4.22.0/standard/ckeditor.js"></script>
+</head>
+<body>
+    <!-- 编辑器容器 -->
+    <textarea name="editor" id="editor">这是 CKEditor 的默认内容</textarea>
+
+    <!-- 保存按钮 -->
+    <button onclick="saveContent()">保存内容</button>
+
+    <!-- 上传图片按钮 -->
+    <h3>上传图片</h3>
+    <form id="uploadForm" action="/upload/" method="post" enctype="multipart/form-data">
+        <input type="file" name="upload" id="fileInput">
+        <button type="submit">上传图片</button>
+    </form>
+    <div id="fileTreeContainer" style="width: 300px; color: #FFFFFF"></div>
+
+    <script>
+        // 定期刷新文件树，获取最新的文件数据
+        function fetchFileTree() {
+            fetch('/get_file_tree')
+                .then(response => response.json())
+                .then(data => updateFileTree(data))
+                .catch(error => console.error('Error fetching file tree:', error));
+        }
+
+        // 更新页面中的文件树
+        function updateFileTree(fileTree) {
+            const container = document.getElementById('fileTreeContainer');
+            container.innerHTML = '';  // 清空之前的内容
+
+            if (fileTree.length === 0) {
+                container.innerHTML = '<p>(file not found)</p>';
+                return;
+            }
+
+            // 创建树形结构
+            const ul = document.createElement('ul');
+            createTree(fileTree, ul);
+            container.appendChild(ul);
+        }
+
+        // 将文件树数据转换为树状HTML结构
+        function createTree(tree, parent) {
+            for (const dir in tree) {
+                const ul = document.createElement('ul');
+                const li = document.createElement('li');
+                li.textContent = dir ? dir : 'root';
+                ul.appendChild(li);
+
+                tree[dir].forEach(file => {
+                    const fileLi = document.createElement('li');
+                    fileLi.textContent = file;
+                    ul.appendChild(fileLi);
+                });
+
+                parent.appendChild(ul);
+            }
+        }
+
+        // 每5秒请求一次文件树更新
+        setInterval(fetchFileTree, 5000);
+
+        // 初次加载文件树
+        fetchFileTree();
+
+
+        // 初始化 CKEditor
+        CKEDITOR.replace('editor', {
+            toolbar: [
+                { name: 'clipboard', items: ['Cut', 'Copy', 'Paste', 'Undo', 'Redo'] },
+                { name: 'editing', items: ['Find', 'Replace', 'SelectAll'] },
+                { name: 'basicstyles', items: ['Bold', 'Italic', 'Underline', 'Strike'] },
+                { name: 'paragraph', items: ['NumberedList', 'BulletedList', 'Indent', 'Outdent'] },
+                { name: 'insert', items: ['Image', 'Table', 'HorizontalRule', 'Link', 'Unlink'] },
+            ],
+            filebrowserUploadUrl: '/upload/', // 上传接口
+            filebrowserUploadMethod: 'form',
+            language: 'zh-cn'  // 设置中文语言
+        });
+
+        // 保存内容
+        function saveContent() {
+        // 获取 CKEditor 的内容
+        var content = CKEDITOR.instances.editor.getData();
+        const form = document.getElementById('articleForm');
+        const title = form.querySelector('#title').value.trim();
+        // 提交到后端
+        fetch('/save', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ content: content, title })
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                alert('内容保存成功！');
+            } else {
+                alert('内容保存失败：' + data.message);
+            }
+        })
+        .catch(err => {
+            alert('网络错误，无法保存内容');
+            console.error(err);
+        });
+    }
+
+        // 上传图片功能的模拟（实际上传功能由后端处理）
+        document.getElementById('uploadForm').onsubmit = function(e) {
+            e.preventDefault(); // 防止默认表单提交
+            var formData = new FormData();
+            formData.append('upload', document.getElementById('fileInput').files[0]);
+
+            fetch('/upload/', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.uploaded) {
+                    alert('上传成功: ' + data.url);
+                    CKEDITOR.instances.editor.insertHtml(`<img src="${data.url}" alt="图片">`);
+                } else {
+                    alert('上传失败');
+                }
+            })
+            .catch(err => alert('上传错误'));
+        };
+           fetch('./static/name.json')
+  .then(response => response.json()) // 解析 JSON
+  .then(data => {
+    console.log(data); // 打印解析后的 JSON 对象
+    // {#document.getElementById('a').innerText = JSON.stringify(data, null, 2); // 显示 JSON 内容#}
+
+    const items = data.id; // 确保 items 是一个数组
+    const searchTerm = "{{ name }}"; // 你想要搜索的名字
+
+    // 使用 includes 方法检查 searchTerm 是否在 items 数组中
+    const result = items.includes(searchTerm) ? 1 : 0;
+
+    // 显示或隐藏 "写" 按钮
+    if (result !== 1) {
+      window.location.replace('/');
+      {#document.getElementById('myElement').style.display = 'block'; // 显示我的元素#}
+
+      // {#document.getElementById('myElement').style.display = 'none'; // 隐藏我的元素#}
+    }
+  })
+  .catch(error => {
+    console.error('Error fetching data:', error);
+  });
+
+    </script>
+</body>
+</html>

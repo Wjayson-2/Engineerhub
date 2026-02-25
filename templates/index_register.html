@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!--=============== REMIXICONS ===============-->
+      <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="../static/assets/css/styles.css">
+
+      <title>Register</title>
+   </head>
+   <body>
+      <div class="login">
+         <img src="../static/assets/img/login-bg.png" alt="login image" class="login__img">
+
+         <form action="/register" class="login__form" method="POST">
+<h1 class="login__title">注册</h1>
+            <div class="login__content">
+               <div class="login__box">
+                  <i class="ri-user-3-line login__icon"></i>
+
+                  <div class="login__box-input">
+{#                      {{ form.username(class="login__input", id="login-email", placeholder=" ") }}#}
+{#                     <input type="email" required class="login__input" id="login-email" placeholder=" ">#}
+
+                     <input type = "text" name = "username" id = "username" class="login__input" required placeholder=" ">
+{#<input type = "text" name = "username" id = "username" class="login__input" placeholder=" ">#}
+                      <label for="username" class="login__label">用户名</label>
+                  </div>
+               </div>
+
+               <div class="login__box">
+                  <i class="ri-lock-2-line login__icon"></i>
+
+                  <div class="login__box-input">
+{#{{ form.password(class="login__input", id="login-pass", placeholder=" ") }}#}
+{#                     <input type="password" required class="login__input" id="login-pass" placeholder=" ">#}
+
+                      <input class="login__input" type = "text" name = "password" id = "password" required placeholder=" ">
+{#                      <input class="login__input" type = "text" name = "password" id = "password" placeholder=" ">#}
+
+                      <label for="password" class="login__label">密码</label>
+                     <i class="ri-eye-off-line login__eye" id="login-eye"></i>
+                  </div>
+               </div>
+            </div>
+
+
+
+
+
+{#        {% if not repeat %}#}
+{#            {% if display %}#}
+{#                <button type="submit" onclick=" " class="login__button" href="/login" >注册成功，去登录</button>#}
+{#            {% endif %}#}
+{##}
+{#        {% endif %}#}
+        <button id= "submit" type="submit" onclick=" " class="login__button" style="display:block;" >提交</button>
+
+
+             <p>
+        {% if repeat %}
+            {% if display %}
+                很抱歉，该用户名已被注册，请重新注册！
+            {% endif %}
+
+        {% endif %}
+    </p>
+{#         <script>#}
+{#             if (! {{ repeat }}){#}
+{#                 if({{ display }}){document.getElementById("submit").innerText="注册成功，去登录"}#}
+{#             }#}
+{#         </script>#}
+         <p>
+         {% if not repeat %}
+            {% if display %}
+                <button type="submit" onclick=" " class="login__button" href="/login" >注册成功!正在跳转...</button>
+                <script>
+
+                document.getElementById('submit').style.display = 'none';
+                setInterval(start,1000)
+                function start(){
+                window.location.replace('/login')}
+                </script>
+
+            {% endif %}
+         {% endif %}
+         </p>
+{#                     <p id="redirect-message" style="display: none;">#}
+{#                {% if display %}#}
+{#                    <button type="button" class="login__button" onclick="window.location.href='/login'">注册成功，去登录</button>#}
+{#                {% endif %}#}
+{#            </p>#}
+{#    <p>#}
+{#        {% if not repeat %}#}
+{#            {% if display %}#}
+{#                <button type="submit" onclick=" " class="login__button" href="/login" >注册成功，去登录</button>#}
+{#            {% endif %}#}
+{#        {% endif %}#}
+{#    </p>#}
+          <p class="login__register">
+               已有账户? <a href="/login">登录!</a>
+            </p>
+                   <p class="login__register">
+                <a href="/">首页</a>
+            </p>
+         </form>
+
+      </div>
+      
+      <!--=============== MAIN JS ===============-->
+      <script src="../static/assets/js/main.js"></script>
+
+   </body>
+</html>

@@ -1,0 +1,1020 @@
+*** Starting uWSGI 2.0.28 (64bit) on [Wed Jan  8 21:14:46 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address 127.0.0.1:8000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x7d1b612afb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7d1b612afb10 pid: 6290 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 6290)
+spawned uWSGI worker 1 (pid: 6291, cores: 2)
+spawned uWSGI worker 2 (pid: 6292, cores: 2)
+spawned uWSGI worker 3 (pid: 6293, cores: 2)
+spawned uWSGI worker 4 (pid: 6295, cores: 2)
+*** Starting uWSGI 2.0.28 (64bit) on [Wed Jan  8 21:15:31 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Wed Jan  8 21:17:37 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Wed Jan  8 21:18:30 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Wed Jan  8 21:26:24 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+[pid: 6295|app: 0|req: 1/1] 114.92.10.22 () {42 vars in 757 bytes} [Wed Jan  8 21:26:40 2025] GET / => generated 21979 bytes in 18 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 2/2] 114.92.10.22 () {42 vars in 704 bytes} [Wed Jan  8 21:26:40 2025] GET /static/css/font-awesome.min.css => generated 23002 bytes in 6 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 1/3] 114.92.10.22 () {42 vars in 698 bytes} [Wed Jan  8 21:26:40 2025] GET /static/css/bootstrap.min.css => generated 113498 bytes in 11 msecs via sendfile() (HTTP/1.1 200) 8 headers in 307 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 2/4] 114.92.10.22 () {42 vars in 684 bytes} [Wed Jan  8 21:26:40 2025] GET /static/css/styles.css => generated 18508 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 298 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 3/5] 114.92.10.22 () {42 vars in 732 bytes} [Wed Jan  8 21:26:40 2025] GET /static/images/logo.png => generated 8035 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 279 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 2/6] 114.92.10.22 () {42 vars in 694 bytes} [Wed Jan  8 21:26:40 2025] GET /static/css/animate.min.css => generated 55844 bytes in 16 msecs via sendfile() (HTTP/1.1 200) 8 headers in 303 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 2/7] 114.92.10.22 () {42 vars in 694 bytes} [Wed Jan  8 21:26:40 2025] GET /static/css/prettyPhoto.css => generated 19888 bytes in 12 msecs via sendfile() (HTTP/1.1 200) 8 headers in 303 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 4/8] 114.92.10.22 () {42 vars in 665 bytes} [Wed Jan  8 21:26:40 2025] GET /static/js/jquery.js => generated 93106 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 301 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 3/9] 114.92.10.22 () {42 vars in 734 bytes} [Wed Jan  8 21:26:40 2025] GET /static/images/about.png => generated 63412 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 283 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 5/10] 114.92.10.22 () {42 vars in 748 bytes} [Wed Jan  8 21:26:40 2025] GET /static/images/portfolio/01.jpg => generated 72447 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 4/11] 114.92.10.22 () {42 vars in 748 bytes} [Wed Jan  8 21:26:40 2025] GET /static/images/portfolio/02.jpg => generated 34484 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 5/12] 114.92.10.22 () {42 vars in 748 bytes} [Wed Jan  8 21:26:40 2025] GET /static/images/portfolio/03.jpg => generated 75852 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 6/13] 114.92.10.22 () {42 vars in 675 bytes} [Wed Jan  8 21:26:40 2025] GET /static/js/mousescroll.js => generated 9509 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 306 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 1/14] 114.92.10.22 () {42 vars in 679 bytes} [Wed Jan  8 21:26:40 2025] GET /static/js/bootstrap.min.js => generated 35601 bytes in 11 msecs via sendfile() (HTTP/1.1 200) 8 headers in 310 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 6/15] 114.92.10.22 () {42 vars in 677 bytes} [Wed Jan  8 21:26:41 2025] GET /static/js/smoothscroll.js => generated 6597 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 2/16] 114.92.10.22 () {42 vars in 689 bytes} [Wed Jan  8 21:26:41 2025] GET /static/js/jquery.isotope.min.js => generated 16033 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 316 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 7/17] 114.92.10.22 () {42 vars in 689 bytes} [Wed Jan  8 21:26:41 2025] GET /static/js/jquery.prettyPhoto.js => generated 22060 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 316 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 8/18] 114.92.10.22 () {42 vars in 687 bytes} [Wed Jan  8 21:26:41 2025] GET /static/js/jquery.inview.min.js => generated 1424 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 312 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 9/19] 114.92.10.22 () {42 vars in 667 bytes} [Wed Jan  8 21:26:41 2025] GET /static/js/wow.min.js => generated 4776 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 302 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 7/20] 114.92.10.22 () {42 vars in 681 bytes} [Wed Jan  8 21:26:41 2025] GET /static/js/custom-scripts.js => generated 3644 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 4/21] 114.92.10.22 () {42 vars in 738 bytes} [Wed Jan  8 21:26:41 2025] GET /static/images/team/02.jpg => generated 28253 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 4/22] 114.92.10.22 () {42 vars in 738 bytes} [Wed Jan  8 21:26:41 2025] GET /static/images/team/01.jpg => generated 29706 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 280 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 5/23] 114.92.10.22 () {42 vars in 738 bytes} [Wed Jan  8 21:26:41 2025] GET /static/images/team/04.jpg => generated 27581 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 10/24] 114.92.10.22 () {42 vars in 738 bytes} [Wed Jan  8 21:26:41 2025] GET /static/images/team/03.jpg => generated 30284 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 6/25] 114.92.10.22 () {42 vars in 765 bytes} [Wed Jan  8 21:26:41 2025] GET /static/images/banner/bg1.png => generated 304265 bytes in 3 msecs via sendfile() (HTTP/1.1 200) 8 headers in 282 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 11/26] 114.92.10.22 () {42 vars in 659 bytes} [Wed Jan  8 21:26:41 2025] GET /static/name.json => generated 37 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 284 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 8/27] 114.92.10.22 () {44 vars in 782 bytes} [Wed Jan  8 21:26:41 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 65452 bytes in 2 msecs via sendfile() (HTTP/1.1 200) 8 headers in 298 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 12/28] 114.92.10.22 () {42 vars in 746 bytes} [Wed Jan  8 21:26:42 2025] GET /static/images/ico/favicon.ico => generated 1150 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 297 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 13/29] 114.92.10.22 () {46 vars in 819 bytes} [Wed Jan  8 21:30:59 2025] GET / => generated 21979 bytes in 1 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 14/30] 114.92.10.22 () {50 vars in 875 bytes} [Wed Jan  8 21:30:59 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 8/31] 114.92.10.22 () {50 vars in 880 bytes} [Wed Jan  8 21:30:59 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 8/32] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 21:30:59 2025] GET /static/css/animate.min.css => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 15/33] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 21:30:59 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 16/34] 114.92.10.22 () {50 vars in 860 bytes} [Wed Jan  8 21:30:59 2025] GET /static/css/styles.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 9/35] 114.92.10.22 () {50 vars in 906 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/logo.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 3/36] 114.92.10.22 () {50 vars in 910 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 17/37] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 4/38] 114.92.10.22 () {50 vars in 838 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/jquery.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 19/39] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 19/40] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 10/41] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 11/42] 114.92.10.22 () {50 vars in 852 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 21/43] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 21/44] 114.92.10.22 () {50 vars in 849 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/mousescroll.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 22/45] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 5/46] 114.92.10.22 () {50 vars in 861 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 6/47] 114.92.10.22 () {50 vars in 841 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/wow.min.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 23/49] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/team/02.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 7/49] 114.92.10.22 () {50 vars in 913 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/team/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 8/50] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 21:30:59 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 24/51] 114.92.10.22 () {50 vars in 941 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 12/52] 114.92.10.22 () {50 vars in 832 bytes} [Wed Jan  8 21:30:59 2025] GET /static/name.json => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 9/53] 114.92.10.22 () {52 vars in 958 bytes} [Wed Jan  8 21:30:59 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 25/54] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/team/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 10/55] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 21:30:59 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 26/56] 114.92.10.22 () {44 vars in 788 bytes} [Wed Jan  8 21:42:57 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6292|app: 0|req: 9/57] 114.92.10.22 () {46 vars in 813 bytes} [Wed Jan  8 21:42:57 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 27/58] 114.92.10.22 () {46 vars in 818 bytes} [Wed Jan  8 21:42:57 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 11/59] 114.92.10.22 () {46 vars in 808 bytes} [Wed Jan  8 21:42:57 2025] GET /static/css/animate.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 12/60] 114.92.10.22 () {46 vars in 808 bytes} [Wed Jan  8 21:42:57 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 10/61] 114.92.10.22 () {46 vars in 798 bytes} [Wed Jan  8 21:42:57 2025] GET /static/css/styles.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 11/62] 114.92.10.22 () {46 vars in 844 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/logo.png => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 12/63] 114.92.10.22 () {46 vars in 848 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/about.png => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 13/64] 114.92.10.22 () {46 vars in 776 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/jquery.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 28/65] 114.92.10.22 () {46 vars in 862 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 29/66] 114.92.10.22 () {46 vars in 862 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 13/67] 114.92.10.22 () {46 vars in 862 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 14/68] 114.92.10.22 () {46 vars in 792 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 15/69] 114.92.10.22 () {46 vars in 787 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/mousescroll.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 30/70] 114.92.10.22 () {46 vars in 790 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 14/71] 114.92.10.22 () {46 vars in 879 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 16/72] 114.92.10.22 () {46 vars in 803 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 31/73] 114.92.10.22 () {48 vars in 896 bytes} [Wed Jan  8 21:42:57 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 15/74] 114.92.10.22 () {46 vars in 803 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 18/75] 114.92.10.22 () {46 vars in 779 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/wow.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 18/76] 114.92.10.22 () {46 vars in 799 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 19/77] 114.92.10.22 () {46 vars in 792 bytes} [Wed Jan  8 21:42:57 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 17/78] 114.92.10.22 () {46 vars in 852 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 17/79] 114.92.10.22 () {46 vars in 851 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/team/01.jpg => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 32/80] 114.92.10.22 () {46 vars in 852 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/team/03.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 13/81] 114.92.10.22 () {46 vars in 852 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/team/04.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 18/82] 114.92.10.22 () {46 vars in 770 bytes} [Wed Jan  8 21:42:57 2025] GET /static/name.json => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 33/83] 114.92.10.22 () {46 vars in 858 bytes} [Wed Jan  8 21:42:57 2025] GET /static/images/ico/favicon.ico => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 34/84] 64.62.197.154 () {36 vars in 539 bytes} [Wed Jan  8 22:06:09 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 35/85] 114.92.10.22 () {46 vars in 819 bytes} [Wed Jan  8 22:07:30 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6293|app: 0|req: 14/86] 114.92.10.22 () {50 vars in 875 bytes} [Wed Jan  8 22:07:30 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 36/87] 114.92.10.22 () {50 vars in 880 bytes} [Wed Jan  8 22:07:30 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 37/88] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:07:30 2025] GET /static/css/animate.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 20/89] 114.92.10.22 () {50 vars in 860 bytes} [Wed Jan  8 22:07:30 2025] GET /static/css/styles.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 38/90] 114.92.10.22 () {50 vars in 906 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/logo.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 21/91] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:07:30 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 39/92] 114.92.10.22 () {50 vars in 910 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 40/93] 114.92.10.22 () {50 vars in 838 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/jquery.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 22/94] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 23/95] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 41/96] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 42/97] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 19/98] 114.92.10.22 () {50 vars in 849 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/mousescroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 43/99] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 15/100] 114.92.10.22 () {50 vars in 852 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 44/101] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 45/102] 114.92.10.22 () {50 vars in 861 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 20/103] 114.92.10.22 () {50 vars in 841 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/wow.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 21/104] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:07:30 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 17/105] 114.92.10.22 () {50 vars in 941 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 17/106] 114.92.10.22 () {50 vars in 832 bytes} [Wed Jan  8 22:07:30 2025] GET /static/name.json => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 46/107] 114.92.10.22 () {52 vars in 958 bytes} [Wed Jan  8 22:07:30 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 47/108] 114.92.10.22 () {50 vars in 913 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/team/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 22/109] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 24/110] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/team/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 48/111] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:07:30 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 49/112] 64.62.197.159 () {36 vars in 531 bytes} [Wed Jan  8 22:07:31 2025] GET /webui/ => generated 207 bytes in 1 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 50/113] 64.62.197.161 () {36 vars in 548 bytes} [Wed Jan  8 22:08:35 2025] GET /favicon.ico => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 51/114] 64.62.197.163 () {36 vars in 567 bytes} [Wed Jan  8 22:09:00 2025] GET /geoserver/web/ => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 25/115] 193.34.212.75 () {30 vars in 334 bytes} [Wed Jan  8 22:09:36 2025] GET / => generated 21979 bytes in 13 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 23/116] 114.92.10.22 () {46 vars in 819 bytes} [Wed Jan  8 22:10:45 2025] GET / => generated 21979 bytes in 18 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 52/117] 114.92.10.22 () {50 vars in 875 bytes} [Wed Jan  8 22:10:45 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 53/118] 114.92.10.22 () {50 vars in 880 bytes} [Wed Jan  8 22:10:45 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 18/119] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:10:45 2025] GET /static/css/animate.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 24/120] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:10:45 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 19/121] 114.92.10.22 () {50 vars in 860 bytes} [Wed Jan  8 22:10:45 2025] GET /static/css/styles.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 54/122] 114.92.10.22 () {50 vars in 906 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/logo.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 55/123] 114.92.10.22 () {50 vars in 910 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 56/124] 114.92.10.22 () {50 vars in 838 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/jquery.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 25/125] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 26/126] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 58/127] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 58/128] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 27/129] 114.92.10.22 () {50 vars in 849 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/mousescroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 59/130] 114.92.10.22 () {50 vars in 852 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 20/131] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 28/132] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 21/133] 114.92.10.22 () {50 vars in 841 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/wow.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 26/134] 114.92.10.22 () {50 vars in 861 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 60/135] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:10:45 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 27/136] 114.92.10.22 () {50 vars in 941 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 22/137] 114.92.10.22 () {50 vars in 832 bytes} [Wed Jan  8 22:10:45 2025] GET /static/name.json => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 61/138] 114.92.10.22 () {52 vars in 958 bytes} [Wed Jan  8 22:10:45 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 62/139] 114.92.10.22 () {50 vars in 913 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/team/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 24/140] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/team/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 24/141] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 25/142] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:10:45 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 28/143] 114.92.10.22 () {46 vars in 819 bytes} [Wed Jan  8 22:13:23 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 63/144] 114.92.10.22 () {50 vars in 875 bytes} [Wed Jan  8 22:13:23 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 29/145] 114.92.10.22 () {50 vars in 880 bytes} [Wed Jan  8 22:13:23 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 26/146] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:13:23 2025] GET /static/css/animate.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 27/147] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:13:23 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 65/148] 114.92.10.22 () {50 vars in 860 bytes} [Wed Jan  8 22:13:23 2025] GET /static/css/styles.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 65/149] 114.92.10.22 () {50 vars in 906 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/logo.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 66/150] 114.92.10.22 () {50 vars in 910 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 30/152] 114.92.10.22 () {50 vars in 838 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/jquery.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 67/152] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 29/153] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 68/154] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 30/155] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 31/156] 114.92.10.22 () {50 vars in 849 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/mousescroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 69/157] 114.92.10.22 () {50 vars in 852 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 32/158] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 28/159] 114.92.10.22 () {50 vars in 861 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 70/160] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 71/161] 114.92.10.22 () {50 vars in 841 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/wow.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 33/162] 114.92.10.22 () {50 vars in 913 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/team/01.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 72/163] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:13:23 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 34/164] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 35/165] 114.92.10.22 () {50 vars in 941 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 73/166] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/team/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 74/167] 114.92.10.22 () {50 vars in 832 bytes} [Wed Jan  8 22:13:23 2025] GET /static/name.json => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 31/168] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:13:23 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 36/169] 114.92.10.22 () {52 vars in 958 bytes} [Wed Jan  8 22:13:23 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 37/170] 60.191.20.210 () {32 vars in 349 bytes} [Wed Jan  8 22:15:43 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6292|app: 0|req: 38/171] 5.181.190.248 () {30 vars in 334 bytes} [Wed Jan  8 22:21:07 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 32/172] 114.92.10.22 () {46 vars in 819 bytes} [Wed Jan  8 22:24:08 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 75/173] 114.92.10.22 () {50 vars in 875 bytes} [Wed Jan  8 22:24:08 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 33/174] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:24:08 2025] GET /static/css/animate.min.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 39/175] 114.92.10.22 () {50 vars in 880 bytes} [Wed Jan  8 22:24:08 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 76/176] 114.92.10.22 () {50 vars in 906 bytes} [Wed Jan  8 22:24:08 2025] GET /static/images/logo.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 40/177] 114.92.10.22 () {50 vars in 870 bytes} [Wed Jan  8 22:24:08 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 34/178] 114.92.10.22 () {50 vars in 860 bytes} [Wed Jan  8 22:24:08 2025] GET /static/css/styles.css => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 77/179] 114.92.10.22 () {50 vars in 910 bytes} [Wed Jan  8 22:24:08 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 35/180] 114.92.10.22 () {50 vars in 838 bytes} [Wed Jan  8 22:24:08 2025] GET /static/js/jquery.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 78/181] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:24:08 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 79/182] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:24:08 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 80/183] 114.92.10.22 () {50 vars in 924 bytes} [Wed Jan  8 22:24:08 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 81/184] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 41/185] 114.92.10.22 () {50 vars in 849 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/mousescroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 42/186] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 82/187] 114.92.10.22 () {50 vars in 852 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 83/188] 114.92.10.22 () {50 vars in 865 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 84/189] 114.92.10.22 () {50 vars in 861 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 85/190] 114.92.10.22 () {50 vars in 841 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/wow.min.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 86/191] 114.92.10.22 () {50 vars in 854 bytes} [Wed Jan  8 22:24:09 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 37/192] 114.92.10.22 () {50 vars in 941 bytes} [Wed Jan  8 22:24:09 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 37/193] 114.92.10.22 () {50 vars in 832 bytes} [Wed Jan  8 22:24:09 2025] GET /static/name.json => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 87/194] 114.92.10.22 () {52 vars in 958 bytes} [Wed Jan  8 22:24:09 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 43/195] 114.92.10.22 () {50 vars in 913 bytes} [Wed Jan  8 22:24:09 2025] GET /static/images/team/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 44/196] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:24:09 2025] GET /static/images/team/03.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 88/197] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:24:09 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 38/198] 114.92.10.22 () {50 vars in 914 bytes} [Wed Jan  8 22:24:09 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 45/199] 43.153.15.51 () {46 vars in 849 bytes} [Wed Jan  8 22:26:02 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 89/200] 114.92.10.22 () {44 vars in 712 bytes} [Wed Jan  8 22:34:30 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 90/201] 114.92.10.22 () {44 vars in 725 bytes} [Wed Jan  8 22:34:30 2025] GET /static/css/bootstrap.min.css => generated 113498 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 307 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 46/202] 114.92.10.22 () {44 vars in 721 bytes} [Wed Jan  8 22:34:30 2025] GET /static/css/animate.min.css => generated 55844 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 303 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 29/203] 114.92.10.22 () {44 vars in 721 bytes} [Wed Jan  8 22:34:30 2025] GET /static/css/prettyPhoto.css => generated 19888 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 303 bytes (0 switches on core 0)
+[pid: 6293|app: 0|req: 30/204] 114.92.10.22 () {44 vars in 731 bytes} [Wed Jan  8 22:34:30 2025] GET /static/css/font-awesome.min.css => generated 23002 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 39/205] 114.92.10.22 () {44 vars in 711 bytes} [Wed Jan  8 22:34:30 2025] GET /static/css/styles.css => generated 18508 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 298 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 40/206] 114.92.10.22 () {44 vars in 692 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/jquery.js => generated 93106 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 301 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 47/207] 114.92.10.22 () {44 vars in 702 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/mousescroll.js => generated 9509 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 306 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 41/208] 114.92.10.22 () {44 vars in 706 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/bootstrap.min.js => generated 35601 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 310 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 91/209] 114.92.10.22 () {44 vars in 704 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/smoothscroll.js => generated 6597 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 48/210] 114.92.10.22 () {44 vars in 716 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/jquery.prettyPhoto.js => generated 22060 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 316 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 92/211] 114.92.10.22 () {44 vars in 716 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/jquery.isotope.min.js => generated 16033 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 316 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 93/212] 114.92.10.22 () {44 vars in 714 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/jquery.inview.min.js => generated 1424 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 312 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 94/213] 114.92.10.22 () {44 vars in 694 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/wow.min.js => generated 4776 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 302 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 95/214] 114.92.10.22 () {44 vars in 708 bytes} [Wed Jan  8 22:34:30 2025] GET /static/js/custom-scripts.js => generated 3644 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 96/215] 114.92.10.22 () {44 vars in 819 bytes} [Wed Jan  8 22:34:30 2025] GET /static/images/logo.png => generated 8035 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 279 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 97/216] 114.92.10.22 () {44 vars in 821 bytes} [Wed Jan  8 22:34:30 2025] GET /static/images/about.png => generated 63412 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 283 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 98/217] 114.92.10.22 () {44 vars in 835 bytes} [Wed Jan  8 22:34:30 2025] GET /static/images/portfolio/01.jpg => generated 72447 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 99/218] 114.92.10.22 () {44 vars in 835 bytes} [Wed Jan  8 22:34:30 2025] GET /static/images/portfolio/02.jpg => generated 34484 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 100/219] 114.92.10.22 () {44 vars in 835 bytes} [Wed Jan  8 22:34:30 2025] GET /static/images/portfolio/03.jpg => generated 75852 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 101/220] 114.92.10.22 () {44 vars in 743 bytes} [Wed Jan  8 22:34:30 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 65452 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 298 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 42/221] 114.92.10.22 () {44 vars in 831 bytes} [Wed Jan  8 22:34:30 2025] GET /static/images/banner/bg1.png => generated 304265 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 282 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 102/222] 114.92.10.22 () {44 vars in 686 bytes} [Wed Jan  8 22:34:30 2025] GET /static/name.json => generated 37 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 284 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 103/223] 114.92.10.22 () {44 vars in 825 bytes} [Wed Jan  8 22:34:31 2025] GET /static/images/team/01.jpg => generated 29706 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 280 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 104/224] 114.92.10.22 () {44 vars in 825 bytes} [Wed Jan  8 22:34:31 2025] GET /static/images/team/02.jpg => generated 28253 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 49/225] 114.92.10.22 () {44 vars in 825 bytes} [Wed Jan  8 22:34:31 2025] GET /static/images/team/03.jpg => generated 30284 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 50/226] 114.92.10.22 () {44 vars in 825 bytes} [Wed Jan  8 22:34:31 2025] GET /static/images/team/04.jpg => generated 27581 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 105/227] 114.92.10.22 () {44 vars in 712 bytes} [Wed Jan  8 22:34:31 2025] GET /static/images/ico/favicon.ico => generated 1150 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 297 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 51/228] 185.16.39.104 () {44 vars in 785 bytes} [Wed Jan  8 22:38:46 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6291|app: 0|req: 43/229] 46.19.138.234 () {44 vars in 782 bytes} [Wed Jan  8 22:39:49 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6292|app: 0|req: 52/230] 179.43.191.146 () {44 vars in 783 bytes} [Wed Jan  8 23:15:57 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 106/231] 172.69.214.188 () {54 vars in 825 bytes} [Wed Jan  8 23:19:59 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6291|app: 0|req: 44/232] 222.104.7.206 () {36 vars in 406 bytes} [Wed Jan  8 23:30:16 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6292|app: 0|req: 53/233] 59.82.21.185 () {36 vars in 539 bytes} [Wed Jan  8 23:30:40 2025] GET / => generated 21979 bytes in 1 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 107/234] 59.82.21.185 () {36 vars in 537 bytes} [Wed Jan  8 23:30:40 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 45/235] 59.82.21.185 () {36 vars in 539 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 1 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 54/236] 59.82.21.185 () {36 vars in 538 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 108/237] 59.82.21.185 () {36 vars in 537 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 109/238] 59.82.21.185 () {36 vars in 539 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 46/239] 59.82.21.185 () {36 vars in 538 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6291|app: 0|req: 47/240] 59.82.21.185 () {36 vars in 539 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 110/241] 59.82.21.185 () {36 vars in 585 bytes} [Wed Jan  8 23:30:41 2025] GET /static/images/about.png => generated 63412 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 283 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 55/242] 59.82.21.185 () {36 vars in 538 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 111/243] 59.82.21.185 () {36 vars in 581 bytes} [Wed Jan  8 23:30:41 2025] GET /static/images/logo.png => generated 8035 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 279 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 112/244] 59.82.21.185 () {36 vars in 539 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 113/245] 59.82.21.185 () {36 vars in 598 bytes} [Wed Jan  8 23:30:41 2025] GET /static/images/portfolio/01.jpg => generated 72447 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 281 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 114/246] 59.82.21.185 () {36 vars in 537 bytes} [Wed Jan  8 23:30:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 115/247] 154.212.141.221 () {32 vars in 354 bytes} [Wed Jan  8 23:31:12 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6293|app: 0|req: 31/248] 182.43.206.14 () {36 vars in 507 bytes} [Wed Jan  8 23:39:38 2025] GET / => generated 21979 bytes in 13 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6293|app: 0|req: 32/249] 91.223.3.201 () {44 vars in 784 bytes} [Wed Jan  8 23:41:09 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 116/250] 182.43.206.14 () {34 vars in 537 bytes} [Wed Jan  8 23:42:19 2025] GET /static/images/ico/favicon.ico => generated 1150 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 297 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 48/251] 193.34.212.75 () {30 vars in 334 bytes} [Wed Jan  8 23:45:53 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6293|app: 0|req: 33/252] 185.247.137.126 () {38 vars in 507 bytes} [Thu Jan  9 00:37:00 2025] GET / => generated 21979 bytes in 1 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6293|app: 0|req: 34/253] 185.247.137.42 () {38 vars in 567 bytes} [Thu Jan  9 00:37:01 2025] GET /static/images/ico/favicon.ico => generated 1150 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 297 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 35/254] 89.248.164.165 () {34 vars in 427 bytes} [Thu Jan  9 01:09:23 2025] GET /ping.js => generated 207 bytes in 1 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 117/255] 115.231.78.4 () {36 vars in 501 bytes} [Thu Jan  9 01:16:52 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6293|app: 0|req: 36/256] 115.231.78.4 () {36 vars in 576 bytes} [Thu Jan  9 01:16:52 2025] GET /static/images/ico/favicon.ico => generated 1150 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 297 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 118/257] 115.231.78.4 () {36 vars in 538 bytes} [Thu Jan  9 01:16:52 2025] GET /robots.txt => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6291|app: 0|req: 49/258] 115.231.78.4 () {36 vars in 548 bytes} [Thu Jan  9 01:16:52 2025] GET /js/html5shiv.js => generated 207 bytes in 1 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 119/259] 115.231.78.4 () {36 vars in 552 bytes} [Thu Jan  9 01:16:52 2025] GET /js/respond.min.js => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 120/260] 115.231.78.4 () {36 vars in 556 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/jquery.js => generated 93106 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 301 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 56/261] 115.231.78.4 () {36 vars in 570 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/bootstrap.min.js => generated 35601 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 310 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 57/262] 115.231.78.4 () {36 vars in 566 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/mousescroll.js => generated 9509 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 306 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 58/263] 115.231.78.4 () {36 vars in 568 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/smoothscroll.js => generated 6597 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 121/264] 115.231.78.4 () {36 vars in 580 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/jquery.prettyPhoto.js => generated 22060 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 316 bytes (0 switches on core 1)
+[pid: 6292|app: 0|req: 59/265] 115.231.78.4 () {36 vars in 580 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/jquery.isotope.min.js => generated 16033 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 316 bytes (0 switches on core 1)
+[pid: 6293|app: 0|req: 37/266] 115.231.78.4 () {36 vars in 578 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/jquery.inview.min.js => generated 1424 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 312 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 122/267] 115.231.78.4 () {36 vars in 558 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/wow.min.js => generated 4776 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 302 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 123/268] 115.231.78.4 () {36 vars in 572 bytes} [Thu Jan  9 01:16:53 2025] GET /static/js/custom-scripts.js => generated 3644 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 124/269] 60.191.20.210 () {32 vars in 349 bytes} [Thu Jan  9 01:24:04 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 125/270] 154.213.187.172 () {50 vars in 902 bytes} [Thu Jan  9 02:04:44 2025] POST /boaform/admin/formLogin => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 60/271] 91.232.195.48 () {34 vars in 487 bytes} [Thu Jan  9 02:17:31 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6292|app: 0|req: 61/272] 205.210.31.8 () {34 vars in 649 bytes} [Thu Jan  9 02:18:23 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 50/273] 193.34.212.75 () {30 vars in 334 bytes} [Thu Jan  9 02:47:53 2025] GET / => generated 21979 bytes in 1 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 126/274] 198.235.24.56 () {32 vars in 611 bytes} [Thu Jan  9 03:06:08 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6293|app: 0|req: 38/275] 91.223.3.201 () {44 vars in 784 bytes} [Thu Jan  9 03:14:17 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 62/276] 34.38.150.142 () {38 vars in 456 bytes} [Thu Jan  9 03:28:27 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 127/277] 185.16.39.104 () {44 vars in 785 bytes} [Thu Jan  9 03:53:43 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 128/278] 60.191.20.210 () {32 vars in 349 bytes} [Thu Jan  9 04:15:16 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6292|app: 0|req: 63/279] 185.196.220.253 () {32 vars in 366 bytes} [Thu Jan  9 04:22:27 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 64/280] 222.253.151.124 () {36 vars in 408 bytes} [Thu Jan  9 04:54:02 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 129/281] 46.19.138.234 () {44 vars in 782 bytes} [Thu Jan  9 05:05:31 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 51/282] 121.181.27.5 () {36 vars in 405 bytes} [Thu Jan  9 05:16:37 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 130/283] 185.82.219.124 () {32 vars in 416 bytes} [Thu Jan  9 05:23:07 2025] GET /.env => generated 207 bytes in 0 msecs (HTTP/1.0 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6291|app: 0|req: 52/284] 124.165.147.33 () {36 vars in 513 bytes} [Thu Jan  9 06:28:34 2025] GET /hlslive-tx-cdn.ysp.cctv.cn/ysp/2024068503.m3u8 => generated 207 bytes in 1 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 131/285] 83.222.191.146 () {46 vars in 772 bytes} [Thu Jan  9 06:29:06 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 53/286] 179.43.191.146 () {44 vars in 783 bytes} [Thu Jan  9 06:29:43 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 132/287] 43.166.1.243 () {46 vars in 849 bytes} [Thu Jan  9 06:34:24 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6291|app: 0|req: 54/288] 172.69.195.122 () {54 vars in 949 bytes} [Thu Jan  9 06:46:25 2025] GET //2020/wp-includes/wlwmanifest.xml => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 133/289] 91.223.3.201 () {44 vars in 784 bytes} [Thu Jan  9 07:02:38 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6293|app: 0|req: 39/290] 14.43.231.49 () {36 vars in 405 bytes} [Thu Jan  9 07:07:28 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6293|app: 0|req: 40/291] 205.210.31.141 () {32 vars in 612 bytes} [Thu Jan  9 07:08:47 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 134/292] 154.213.187.172 () {50 vars in 902 bytes} [Thu Jan  9 07:10:17 2025] POST /boaform/admin/formLogin => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6291|app: 0|req: 55/293] 118.26.38.106 () {42 vars in 674 bytes} [Thu Jan  9 07:17:56 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 65/294] 118.26.38.106 () {42 vars in 732 bytes} [Thu Jan  9 07:17:56 2025] GET /static/images/ico/favicon.ico => generated 1150 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 297 bytes (0 switches on core 0)
+[pid: 6295|app: 0|req: 135/295] 118.26.38.106 () {42 vars in 709 bytes} [Thu Jan  9 07:17:57 2025] GET /js/html5shiv.js => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 136/296] 118.26.38.106 () {42 vars in 711 bytes} [Thu Jan  9 07:17:57 2025] GET /static/js/jquery.js => generated 93106 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 301 bytes (0 switches on core 1)
+[pid: 6291|app: 0|req: 56/297] 118.26.38.106 () {42 vars in 722 bytes} [Thu Jan  9 07:17:57 2025] GET /static/js/mousescroll.js => generated 9509 bytes in 0 msecs via sendfile() (HTTP/1.1 200) 8 headers in 306 bytes (0 switches on core 0)
+[pid: 6291|app: 0|req: 57/298] 118.26.38.106 () {42 vars in 737 bytes} [Thu Jan  9 07:17:57 2025] GET /static/js/jquery.prettyPhoto.js => generated 22060 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 316 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 137/299] 118.26.38.106 () {42 vars in 733 bytes} [Thu Jan  9 07:17:57 2025] GET /static/js/jquery.inview.min.js => generated 1424 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 312 bytes (0 switches on core 0)
+[pid: 6292|app: 0|req: 66/300] 118.26.38.106 () {42 vars in 726 bytes} [Thu Jan  9 07:17:57 2025] GET /static/js/custom-scripts.js => generated 3644 bytes in 1 msecs via sendfile() (HTTP/1.1 200) 8 headers in 308 bytes (0 switches on core 1)
+[pid: 6295|app: 0|req: 138/301] 213.123.183.167 () {36 vars in 408 bytes} [Thu Jan  9 07:19:52 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 139/302] 87.120.115.34 () {38 vars in 552 bytes} [Thu Jan  9 07:26:49 2025] GET /.env => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 140/303] 124.165.147.33 () {36 vars in 513 bytes} [Thu Jan  9 07:31:34 2025] GET /hlslive-hs-cdn.ysp.cctv.cn/ysp/2024078203.m3u8 => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 141/304] 195.3.223.55 () {44 vars in 784 bytes} [Thu Jan  9 07:41:08 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6292|app: 0|req: 67/305] 172.169.3.243 () {36 vars in 417 bytes} [Thu Jan  9 07:41:16 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 142/306] 60.191.20.210 () {32 vars in 349 bytes} [Thu Jan  9 07:43:11 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 143/307] 172.169.191.209 () {36 vars in 447 bytes} [Thu Jan  9 07:58:56 2025] GET /portal/redlion => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 144/308] 218.144.199.223 () {36 vars in 408 bytes} [Thu Jan  9 08:58:08 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.0 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 68/309] 193.34.212.75 () {30 vars in 334 bytes} [Thu Jan  9 09:09:44 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6292|app: 0|req: 69/310] 185.16.39.104 () {44 vars in 785 bytes} [Thu Jan  9 09:16:49 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6291|app: 0|req: 58/311] 162.158.41.84 () {52 vars in 846 bytes} [Thu Jan  9 09:20:29 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 6295|app: 0|req: 145/312] 35.203.210.191 () {34 vars in 651 bytes} [Thu Jan  9 09:37:28 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 6295|app: 0|req: 146/313] 4.151.228.127 () {36 vars in 451 bytes} [Thu Jan  9 10:21:35 2025] GET /manager/text/list => generated 207 bytes in 0 msecs (HTTP/1.1 404) 3 headers in 101 bytes (1 switches on core 1)
+...brutally killing workers...
+Gracefully killing worker 1 (pid: 6291)...
+worker 1 buried after 1 seconds
+worker 2 buried after 1 seconds
+worker 3 buried after 1 seconds
+worker 4 buried after 1 seconds
+binary reloading uWSGI...
+chdir() to /home/jmh/myproject
+closing all non-uwsgi socket fds > 2 (max_fd = 65535)...
+found fd 3 mapped to socket 0 (127.0.0.1:8000)
+running /home/jmh/myproject/myprojectenv/bin/uwsgi
+[uWSGI] getting INI configuration from myproject.ini
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 10:29:19 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 inherited INET address 127.0.0.1:8000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x77c3278afb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x77c3278afb10 pid: 6290 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+gracefully (RE)spawned uWSGI master process (pid: 6290)
+spawned uWSGI worker 1 (pid: 34722, cores: 2)
+spawned uWSGI worker 2 (pid: 34724, cores: 2)
+spawned uWSGI worker 3 (pid: 34726, cores: 2)
+spawned uWSGI worker 4 (pid: 34727, cores: 2)
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 10:31:35 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 1024
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address 127.0.0.1:8000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x737c47cafb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x737c47cafb10 pid: 1012 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 1012)
+spawned uWSGI worker 1 (pid: 1871, cores: 2)
+spawned uWSGI worker 2 (pid: 1873, cores: 2)
+spawned uWSGI worker 3 (pid: 1874, cores: 2)
+spawned uWSGI worker 4 (pid: 1875, cores: 2)
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 10:33:05 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 1024
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address 127.0.0.1:8000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x70963f8afb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x70963f8afb10 pid: 3556 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 3556)
+spawned uWSGI worker 1 (pid: 3558, cores: 2)
+spawned uWSGI worker 2 (pid: 3559, cores: 2)
+spawned uWSGI worker 3 (pid: 3561, cores: 2)
+spawned uWSGI worker 4 (pid: 3562, cores: 2)
+Thu Jan  9 10:34:35 2025 - uWSGI worker 4 error: the master disconnected from this worker. Shutting down the worker.
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 11:19:47 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address 127.0.0.1:8000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x76ee288afb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x76ee288afb10 pid: 5141 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 5141)
+spawned uWSGI worker 1 (pid: 5142, cores: 2)
+spawned uWSGI worker 2 (pid: 5144, cores: 2)
+spawned uWSGI worker 3 (pid: 5145, cores: 2)
+spawned uWSGI worker 4 (pid: 5147, cores: 2)
+uwsgi_proto_http_parser() -> client closed connection
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 11:24:31 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 11:26:52 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 11:27:07 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+uwsgi_proto_http_parser() -> client closed connection
+uwsgi_proto_http_parser() -> client closed connection
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 11:39:23 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 11:40:03 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+...brutally killing workers...
+Gracefully killing worker 1 (pid: 5142)...
+Gracefully killing worker 2 (pid: 5144)...
+worker 1 buried after 1 seconds
+worker 2 buried after 1 seconds
+worker 3 buried after 1 seconds
+worker 4 buried after 1 seconds
+binary reloading uWSGI...
+chdir() to /home/jmh/myproject
+closing all non-uwsgi socket fds > 2 (max_fd = 65535)...
+found fd 3 mapped to socket 0 (127.0.0.1:8000)
+running /home/jmh/myproject/myprojectenv/bin/uwsgi
+[uWSGI] getting INI configuration from myproject.ini
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 11:44:36 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 inherited INET address 127.0.0.1:8000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x7446efaafb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x7446efaafb10 pid: 5141 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+gracefully (RE)spawned uWSGI master process (pid: 5141)
+spawned uWSGI worker 1 (pid: 7915, cores: 2)
+spawned uWSGI worker 2 (pid: 7916, cores: 2)
+spawned uWSGI worker 3 (pid: 7917, cores: 2)
+spawned uWSGI worker 4 (pid: 7921, cores: 2)
+Thu Jan  9 11:46:05 2025 - uWSGI worker 3 error: the master disconnected from this worker. Shutting down the worker.
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 12:04:52 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address 127.0.0.1:8000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x76af0b0afb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x76af0b0afb10 pid: 4464 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 4464)
+spawned uWSGI worker 1 (pid: 4465, cores: 2)
+spawned uWSGI worker 2 (pid: 4467, cores: 2)
+spawned uWSGI worker 3 (pid: 4468, cores: 2)
+spawned uWSGI worker 4 (pid: 4470, cores: 2)
+uwsgi_proto_http_parser() -> client closed connection
+uwsgi_proto_http_parser() -> client closed connection
+uwsgi_proto_http_parser() -> client closed connection
+uwsgi_proto_http_parser() -> client closed connection
+uwsgi_proto_http_parser() -> client closed connection
+uwsgi_proto_http_parser() -> client closed connection
+uwsgi_proto_http_parser() -> client closed connection
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 12:51:33 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (0.0.0.0:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 12:52:02 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 bound to TCP address 0.0.0.0:5000 fd 3
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+PEP 405 virtualenv detected: /home/jmh/myproject/myprojectenv
+Set PythonHome to /home/jmh/myproject/myprojectenv
+Python main interpreter initialized at 0x730bac2afb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 416720 bytes (406 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x730bac2afb10 pid: 5826 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+spawned uWSGI master process (pid: 5826)
+spawned uWSGI worker 1 (pid: 5827, cores: 2)
+spawned uWSGI worker 2 (pid: 5829, cores: 2)
+spawned uWSGI worker 3 (pid: 5831, cores: 2)
+spawned uWSGI worker 4 (pid: 5833, cores: 2)
+[pid: 5833|app: 0|req: 1/1] 114.92.10.22 () {36 vars in 714 bytes} [Thu Jan  9 12:53:08 2025] GET / => generated 21979 bytes in 24 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 0)
+[pid: 5833|app: 0|req: 3/2] 114.92.10.22 () {40 vars in 770 bytes} [Thu Jan  9 12:53:08 2025] GET /static/css/animate.min.css => generated 0 bytes in 16 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 3/3] 114.92.10.22 () {40 vars in 780 bytes} [Thu Jan  9 12:53:08 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 20 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 1/4] 114.92.10.22 () {40 vars in 775 bytes} [Thu Jan  9 12:53:08 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 22 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 5829|app: 0|req: 1/5] 114.92.10.22 () {40 vars in 760 bytes} [Thu Jan  9 12:53:08 2025] GET /static/css/styles.css => generated 0 bytes in 20 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 2/6] 114.92.10.22 () {40 vars in 770 bytes} [Thu Jan  9 12:53:08 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 29 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 2/7] 114.92.10.22 () {36 vars in 676 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/jquery.js => generated 0 bytes in 30 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 2/8] 114.92.10.22 () {40 vars in 806 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/logo.png => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 4/9] 114.92.10.22 () {40 vars in 810 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 5/10] 114.92.10.22 () {36 vars in 687 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/mousescroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 1)
+[pid: 5829|app: 0|req: 3/11] 114.92.10.22 () {36 vars in 692 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 5829|app: 0|req: 3/12] 114.92.10.22 () {36 vars in 690 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 3/13] 114.92.10.22 () {36 vars in 703 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 4/14] 114.92.10.22 () {36 vars in 703 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 4/15] 114.92.10.22 () {36 vars in 699 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 5827|app: 0|req: 4/16] 114.92.10.22 () {36 vars in 679 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/wow.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 6/17] 114.92.10.22 () {36 vars in 692 bytes} [Thu Jan  9 12:53:08 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 8/18] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 8/19] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5827|app: 0|req: 5/20] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 9/21] 114.92.10.22 () {36 vars in 751 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/team/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 5/22] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 10/23] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/team/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 6/24] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5827|app: 0|req: 6/25] 114.92.10.22 () {36 vars in 779 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 11/27] 114.92.10.22 () {38 vars in 801 bytes} [Thu Jan  9 12:53:08 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 7/27] 114.92.10.22 () {36 vars in 670 bytes} [Thu Jan  9 12:53:08 2025] GET /static/name.json => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 12/28] 114.92.10.22 () {36 vars in 758 bytes} [Thu Jan  9 12:53:08 2025] GET /static/images/ico/favicon.ico => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 0)
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 12:59:35 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+[pid: 5833|app: 0|req: 13/29] 114.92.10.22 () {34 vars in 683 bytes} [Thu Jan  9 12:59:40 2025] GET / => generated 21979 bytes in 1 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 5831|app: 0|req: 8/30] 114.92.10.22 () {36 vars in 713 bytes} [Thu Jan  9 12:59:40 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 9/31] 114.92.10.22 () {36 vars in 718 bytes} [Thu Jan  9 12:59:40 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 10/32] 114.92.10.22 () {36 vars in 708 bytes} [Thu Jan  9 12:59:40 2025] GET /static/css/animate.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 14/33] 114.92.10.22 () {36 vars in 708 bytes} [Thu Jan  9 12:59:40 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 7/34] 114.92.10.22 () {36 vars in 698 bytes} [Thu Jan  9 12:59:40 2025] GET /static/css/styles.css => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 15/35] 114.92.10.22 () {36 vars in 744 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/logo.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 16/36] 114.92.10.22 () {36 vars in 676 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/jquery.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 11/37] 114.92.10.22 () {36 vars in 779 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 12/38] 114.92.10.22 () {38 vars in 801 bytes} [Thu Jan  9 12:59:40 2025] GET /static/fonts/fontawesome-webfont.woff?v=4.2.0 => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 214 bytes (0 switches on core 0)
+[pid: 5829|app: 0|req: 4/40] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 17/40] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 8/41] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 3 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 13/42] 114.92.10.22 () {36 vars in 748 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 14/43] 114.92.10.22 () {36 vars in 692 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 9/45] 114.92.10.22 () {36 vars in 703 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 18/45] 114.92.10.22 () {36 vars in 690 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 5829|app: 0|req: 5/46] 114.92.10.22 () {36 vars in 687 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/mousescroll.js => generated 0 bytes in 3 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 19/47] 114.92.10.22 () {36 vars in 703 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 1)
+[pid: 5829|app: 0|req: 6/48] 114.92.10.22 () {36 vars in 699 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 21/49] 114.92.10.22 () {36 vars in 679 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/wow.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 21/50] 114.92.10.22 () {36 vars in 692 bytes} [Thu Jan  9 12:59:40 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 3 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 15/51] 114.92.10.22 () {36 vars in 751 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/team/01.jpg => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 1)
+[pid: 5827|app: 0|req: 10/52] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 11/53] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/team/03.jpg => generated 0 bytes in 0 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 16/54] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5829|app: 0|req: 7/55] 114.92.10.22 () {36 vars in 670 bytes} [Thu Jan  9 12:59:40 2025] GET /static/name.json => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 17/56] 114.92.10.22 () {36 vars in 758 bytes} [Thu Jan  9 12:59:40 2025] GET /static/images/ico/favicon.ico => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 22/57] 114.92.10.22 () {34 vars in 683 bytes} [Thu Jan  9 12:59:41 2025] GET / => generated 21979 bytes in 0 msecs (HTTP/1.1 200) 3 headers in 96 bytes (1 switches on core 1)
+[pid: 5833|app: 0|req: 23/58] 114.92.10.22 () {36 vars in 713 bytes} [Thu Jan  9 12:59:41 2025] GET /static/css/bootstrap.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 18/59] 114.92.10.22 () {36 vars in 718 bytes} [Thu Jan  9 12:59:41 2025] GET /static/css/font-awesome.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 210 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 24/60] 114.92.10.22 () {36 vars in 708 bytes} [Thu Jan  9 12:59:41 2025] GET /static/css/animate.min.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 5829|app: 0|req: 8/61] 114.92.10.22 () {36 vars in 708 bytes} [Thu Jan  9 12:59:41 2025] GET /static/css/prettyPhoto.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 25/62] 114.92.10.22 () {36 vars in 698 bytes} [Thu Jan  9 12:59:41 2025] GET /static/css/styles.css => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 200 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 19/63] 114.92.10.22 () {36 vars in 676 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/jquery.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 20/64] 114.92.10.22 () {36 vars in 744 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/logo.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 26/66] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/portfolio/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5829|app: 0|req: 9/66] 114.92.10.22 () {36 vars in 779 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/banner/bg1.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 197 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 28/68] 114.92.10.22 () {36 vars in 748 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/about.png => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 0)
+[pid: 5829|app: 0|req: 10/68] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/portfolio/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 28/69] 114.92.10.22 () {36 vars in 762 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/portfolio/02.jpg => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5829|app: 0|req: 11/70] 114.92.10.22 () {36 vars in 692 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/bootstrap.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 205 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 21/71] 114.92.10.22 () {36 vars in 690 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/smoothscroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 5827|app: 0|req: 12/72] 114.92.10.22 () {36 vars in 687 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/mousescroll.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 202 bytes (0 switches on core 0)
+[pid: 5833|app: 0|req: 30/73] 114.92.10.22 () {36 vars in 703 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/jquery.isotope.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 1)
+[pid: 5833|app: 0|req: 30/74] 114.92.10.22 () {36 vars in 703 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/jquery.prettyPhoto.js => generated 0 bytes in 3 msecs (HTTP/1.1 304) 5 headers in 211 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 22/75] 114.92.10.22 () {36 vars in 699 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/jquery.inview.min.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 208 bytes (0 switches on core 0)
+[pid: 5831|app: 0|req: 23/76] 114.92.10.22 () {36 vars in 692 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/custom-scripts.js => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 204 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 25/77] 114.92.10.22 () {36 vars in 751 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/team/01.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 195 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 25/78] 114.92.10.22 () {36 vars in 679 bytes} [Thu Jan  9 12:59:41 2025] GET /static/js/wow.min.js => generated 0 bytes in 2 msecs (HTTP/1.1 304) 5 headers in 198 bytes (0 switches on core 0)
+[pid: 5827|app: 0|req: 13/80] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/team/02.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 26/80] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/team/03.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 27/81] 114.92.10.22 () {36 vars in 752 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/team/04.jpg => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 1)
+[pid: 5831|app: 0|req: 28/82] 114.92.10.22 () {36 vars in 670 bytes} [Thu Jan  9 12:59:41 2025] GET /static/name.json => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 196 bytes (0 switches on core 0)
+[pid: 5829|app: 0|req: 12/83] 114.92.10.22 () {36 vars in 758 bytes} [Thu Jan  9 12:59:41 2025] GET /static/images/ico/favicon.ico => generated 0 bytes in 1 msecs (HTTP/1.1 304) 5 headers in 199 bytes (0 switches on core 1)
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 13:00:32 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 13:05:30 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+writing pidfile to uwsgi.pid
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+chdir() to /home/jmh/myproject
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+...brutally killing workers...
+...brutally killing workers...
+Gracefully killing worker 4 (pid: 5833)...
+worker 4 buried after 2 seconds
+worker 4 buried after 2 seconds
+worker 1 buried after 3 seconds
+worker 2 buried after 3 seconds
+worker 3 buried after 3 seconds
+binary reloading uWSGI...
+chdir() to /home/jmh/myproject
+closing all non-uwsgi socket fds > 2 (max_fd = 65535)...
+found fd 3 mapped to socket 0 (127.0.0.1:8000)
+worker 1 buried after 3 seconds
+worker 2 buried after 3 seconds
+worker 3 buried after 3 seconds
+binary reloading uWSGI...
+chdir() to /home/jmh/myproject
+closing all non-uwsgi socket fds > 2 (max_fd = 65535)...
+found fd 3 mapped to socket 0 (0.0.0.0:5000)
+running /home/jmh/myproject/myprojectenv/bin/uwsgi
+[uWSGI] getting INI configuration from myproject.ini
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 13:08:56 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+uwsgi socket 0 inherited INET address 127.0.0.1:8000 fd 3
+running /home/jmh/myproject/myprojectenv/bin/uwsgi
+[uWSGI] getting INI configuration from myproject.ini
+*** Starting uWSGI 2.0.28 (64bit) on [Thu Jan  9 13:08:56 2025] ***
+compiled with version: 13.3.0 on 08 January 2025 05:12:44
+os: Linux-6.8.0-51-generic #52-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  5 13:09:44 UTC 2024
+nodename: iZuf64cztlpdbl487jqbw9Z
+machine: x86_64
+clock source: unix
+pcre jit disabled
+detected number of CPU cores: 2
+current working directory: /home/jmh/myproject
+detected binary path: /home/jmh/myproject/myprojectenv/bin/uwsgi
+your processes number limit is 6475
+your memory page size is 4096 bytes
+detected max file descriptor number: 65535
+lock engine: pthread robust mutexes
+thunder lock: disabled (you can enable it with --thunder-lock)
+Python version: 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:42:05) [GCC 11.2.0]
+Python main interpreter initialized at 0x7ccbc24afb10
+python threads support enabled
+your server socket listen backlog is limited to 100 connections
+your mercy for graceful operations on workers is 60 seconds
+mapped 703440 bytes (686 KB) for 8 cores
+*** Operational MODE: preforking+threaded ***
+probably another instance of uWSGI is running on the same address (127.0.0.1:8000).
+bind(): Address already in use [core/socket.c line 769]
+WSGI app 0 (mountpoint='') ready in 1 seconds on interpreter 0x7ccbc24afb10 pid: 4464 (default app)
+*** uWSGI is running in multiple interpreter mode ***
+gracefully (RE)spawned uWSGI master process (pid: 4464)
+spawned uWSGI worker 1 (pid: 7885, cores: 2)
+spawned uWSGI worker 2 (pid: 7887, cores: 2)
+spawned uWSGI worker 3 (pid: 7889, cores: 2)
+spawned uWSGI worker 4 (pid: 7891, cores: 2)

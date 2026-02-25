@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<body>
+
+<ul>
+
+{% if g.is_logged_in %}
+    <li><a >欢迎 {{ name }}</a></li>
+{% else %}
+    <li><a href="login">快登录</a></li>
+{% endif %}
+  <li><a class="active" href="/">主页</a></li>
+<li><a class="read" href="/read">文章</a></li>
+
+<li><a class="read" href="/write">写</a></li>
+<div class="dropdown">
+
+
+            <a href="write" id="write" style="display:none;">写</a>
+        {% if g.is_logged_in %}
+        <a href="logout">登出</a>
+        {% endif %}
+
+
+</div>
+</ul>
+</body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modify Name List</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h1>Modify Name List</h1>
+    <form id="nameForm">
+        <label for="name">Enter Name:</label>
+        <input type="text" id="name" required>
+        <button type="submit" >Add Name</button>
+    </form>
+
+    <h2>Current Names</h2>
+    <ul id="nameList">
+        <!-- Name list will appear here -->
+    </ul>
+
+    <script>
+        $(document).ready(function() {
+            // Load existing names when the page loads
+            function loadNames() {
+                $.get('/get_names', function(data) {
+                    $('#nameList').empty();
+                    data.id.forEach(function(name) {
+                        $('#nameList').append(`
+                            <li>
+                                ${name}
+
+                                <button class="deleteBtn" data-name="${name}">Delete</button>
+
+                            </li>
+                        `);
+                    });
+                });
+            }
+
+            // Add a new name
+            $('#nameForm').submit(function(event) {
+                event.preventDefault();
+                var name = $('#name').val();
+                $.ajax({
+                    url: '/add_name',
+                    type: 'POST',
+                    contentType: 'application/json',
+                    data: JSON.stringify({ name: name }),
+                    success: function(response) {
+                        alert(response.message);
+                        loadNames();  // Reload the name list
+                        $('#name').val('');  // Clear input field
+                    },
+                    error: function(error) {
+                        alert(error.responseJSON.message);
+                    }
+                });
+            });
+
+            // Delete a name
+            $(document).on('click', '.deleteBtn', function() {
+                var name = $(this).data('name');
+                if (name!=="lily") {
+                    $.ajax({
+                        url: '/delete_name',
+                        type: 'POST',
+                        contentType: 'application/json',
+                        data: JSON.stringify({name: name}),
+                        success: function (response) {
+                            alert(response.message);
+                            loadNames();  // Reload the name list after deletion
+                        },
+                        error: function (error) {
+                            alert(error.responseJSON.message);
+                        }
+                    });
+                }else{
+                    alert('这是管理员!');
+                }
+            });
+
+
+            // Initial load of names
+            loadNames();
+
+        });
+   fetch('./static/name.json')
+  .then(response => response.json()) // 解析 JSON
+  .then(data => {
+    console.log(data); // 打印解析后的 JSON 对象
+    // {#document.getElementById('a').innerText = JSON.stringify(data, null, 2); // 显示 JSON 内容#}
+
+    const items = data.id; // 确保 items 是一个数组
+    const searchTerm = "{{ name }}"; // 你想要搜索的名字
+
+    // 使用 includes 方法检查 searchTerm 是否在 items 数组中
+    const result = items.includes(searchTerm) ? 1 : 0;
+
+    // 显示或隐藏 "写" 按钮
+    if (result !== 1) {
+      window.location.replace('/');
+      {#document.getElementById('myElement').style.display = 'block'; // 显示我的元素#}
+
+      // {#document.getElementById('myElement').style.display = 'none'; // 隐藏我的元素#}
+    }
+  })
+  .catch(error => {
+    console.error('Error fetching data:', error);
+  });
+
+
+
+    </script>
+</body>
+</html>

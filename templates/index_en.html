@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="webthemez">
+    <title>Engineer hub</title>
+	<!-- core CSS -->
+    <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../static/css/font-awesome.min.css" rel="stylesheet">
+    <link href="../static/css/animate.min.css" rel="stylesheet">
+    <link href="../static/css/prettyPhoto.css" rel="stylesheet">
+    <link href="../static/css/styles.css" rel="stylesheet">
+    <!--[if lt IE 9]>
+    <script src="js/html5shiv.js"></script>
+    <script src="js/respond.min.js"></script>
+    <![endif]-->       
+    <link rel="shortcut icon" href="../static/images/ico/favicon.ico">
+</head> 
+<style>
+    .scroll-container {
+            margin-top: 60px; /* 给容器顶部添加间隙，避免被导航栏遮挡 */
+            {#flex-grow: 1; /* 让容器占据剩余的空间 */#}
+            overflow-y: scroll;  /* 启用垂直滚动 */
+            padding-right: 20px;  /* 预留滚动条空间 */
+            {#border: 2px solid #ddd;#}
+            border-radius: 10px;
+            background-color: #fff;
+            z-index: 0;
+            height: calc(100vh - 60px); /* 设置滚动容器的高度为整个视口高度减去导航栏高度 */
+        }
+
+        /* 文章列表容器 */
+        .article-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 10px;  /* 为列表增加一些内边距 */
+        }
+
+        /* 每篇文章的样式 */
+        .article-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #e9f7fe;
+            padding: 20px;
+            {#border: 2px solid #ccc;#}
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            height: 100px;
+            opacity: 1;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        /* 文章标题样式 */
+        .article-box a {
+            text-decoration: none;
+            color: #333;
+            font-size: 18px;
+        }
+</style>
+<body id="home">
+
+    <header id="header">
+        <nav id="main-nav" class="navbar navbar-default navbar-fixed-top" role="banner">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="/"><img src="../static/images/logo.png" alt="logo"></a>
+                </div>
+				
+                <div class="collapse navbar-collapse navbar-right">
+                    <ul class="nav navbar-nav">
+
+
+                        <li class="scroll"><a href="#home">Home</a></li>
+                        <li class="scroll"><a href="#business-stats">Conrad Challenge</a></li>
+			<li class="scroll"><a href="#about">About us</a></li>
+                        <li class="scroll"><a href="#services">Contents</a></li>
+                        <li class="scroll"><a href="#portfolio">Activities</a></li>
+                        <li class="scroll"><a href="#our-team">Our team</a></li>
+		        <li class="scroll"><a href="#pricing">Articles</a></li>
+                        <li class="scroll"><a href="#contact-us">Contact us</a></li>
+                        <li class="scroll"><a href="/">简体中文</a></li>
+
+                        {% if g.is_logged_in %}
+                            <li><a id="write">Welcome, {{ name }}</a></li>
+                            <li><a href="write" id="add" style="display:none;">Welcome {{ name }}</a></li>
+                        {% else %}
+                            <li><a href="login">Login</a></li>
+                        {% endif %}
+
+                            {% if g.is_logged_in %}
+                            <li><a href="logout">登出</a></li>
+                            {% endif %}
+                    </ul>
+                </div>
+            </div><!--/.container-->
+        </nav><!--/nav-->
+    </header><!--/header-->
+
+    <section id="hero-banner">
+             <div class="banner-inner">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-sm-6">
+                                 
+                                    <h2>Welcome to the engineer hub!</h2>
+                                    <p>The Engineer hub is a platform for all students interested in engineering at the University to communicate with each other, aiming to provide a convenient window for them to further their development in engineering.</p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section><!--/#main-slider-->
+{#<section class="download-now" id="getstarted">#}
+{#        <div class="container">#}
+{#		 <div class="section-header">#}
+{#                <h2 class="section-title wow fadeInDown">简介</h2>#}
+{#                <p class="wow fadeInDown">工程社向社员教授实际的专业工程设计软件的使用，例如AutoCAD, Fusion360。工程社会反复的带领社员设计,<br>制作各色工程项目，以锻炼社员的实际熟练度与水平。制作出的项目会服务于校园，帮助提升校园环境。同时，<br>工程社会组织社员参加工程类竞赛。我们会对工程知识进行科普，科普著名，经典，巧妙，普遍的工程设计，<br>以提高大众对于工程的兴趣。</p>#}
+{#            </div>#}
+{#			#}
+{#          <div class="row">#}
+{#            <div class="col-md-8 wp1 animated fadeInUp"> #}
+{#              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget risus vitae massa semper aliquam quis mattis quam. Morbi vitae tortor tempus, placerat leo et, suscipit lectus. Phasellus ut euismod massa, eu eleifend ipsum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget risus vitae massa semper aliquam quis mattis quam. Morbi vitae tortor tempus, placerat leo et, suscipit lectus. Phasellus ut euismod massa, eu eleifend ipsum.</p>#}
+{#              <p>工程社向社员教授实际的专业工程设计软件的使用，例如AutoCAD, Fusion360。工程社会反复的带领社员设计，制作各色工程项目，以锻炼社员的实际熟练度与水平。制作出的项目会服务于校园，帮助提升校园环境。同时，工程社会组织社员参加工程类竞赛。我们会对工程知识进行科普，科普著名，经典，巧妙，普遍的工程设计，以提高大众对于工程的兴趣。</p>#}
+{##}
+{#            </div>#}
+{#          </div>#}
+{#        </div>#}
+{#      </section>#}
+ <section id="about">
+        <div class="container">
+
+            <div class="section-header">
+                <h2 class="section-title wow fadeInDown">About us</h2>
+{#                <p class="wow fadeInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget risus vitae massa <br> semper aliquam quis mattis quam.</p>#}
+            </div>
+
+            <div class="row">
+                <div class="col-sm-6 wow fadeInLeft">
+                  <img class="img-responsive" src="../static/images/about.png" alt="">
+                </div>
+
+                <div class="col-sm-6 wow fadeInRight">
+                    <h3 class="column-title">The engineer hub</h3>
+                    <p>The Engineer hub teaches its members the use of real-world professional engineering design software such as AutoCAD, Fusion360, etc. The Engineering Club repeatedly leads its members in designing and producing various engineering projects in order to hone their proficiency in real-world projects. The projects produced will be used to serve the campus and help improve the campus environment. At the same time, the Engineering Club organizes engineering competitions for its members. We popularize engineering knowledge and famous, classic, ingenious, and universal engineering designs to raise public interest in engineering.</p>
+<!--?                    <p>工程社向社员教授实际的专业工程设计软件的使用，例如AutoCAD, Fusion360。工程社会反复的带领社员设计,<br>制作各色工程项目，以锻炼社员的实际熟练度与水平。制作出的项目会服务于校园，帮助提升校园环境。同时，<br>工程社会组织社员参加工程类竞赛。我们会对工程知识进行科普，科普著名，经典，巧妙，普遍的工程设计，<br>以提高大众对于工程的兴趣。</p>-->
+
+{#                    <p>Nulla eu neque commodo, dapibus dolor eget, dictum arcu. In nec purus eu tellus consequat ultricies. Donec feugiat tempor turpis, rutrum sagittis mi venenatis at. Sed molestie lorem a blandit congue. Ut pellentesque odio quis leo volutpat, vitae vulputate felis condimentum. </p>#}
+
+{#					<p>Praesent vulputate fermentum lorem, id rhoncus sem vehicula eu. Quisque ullamcorper, orci adipiscing auctor viverra, velit arcu malesuada metus, in volutpat tellus sem at justo.</p>#}
+
+
+{#                    <a class="btn btn-primary" href="#">Learn More</a>#}
+
+                </div>
+            </div>
+        </div>
+    </section><!--/#about-->
+
+   
+   <section id="services" >
+        <div class="container">
+
+            <div class="section-header">
+                <h2 class="section-title wow fadeInDown">Contents</h2>
+                <p class="wow fadeInDown">At engineer hub, you will learn</p>
+            </div>
+
+            <div class="row">
+                <div class="features">
+                    <div class="col-md-4 col-sm-6 wow fadeInUp" data-wow-duration="300ms" data-wow-delay="0ms">
+                        <div class="media service-box">
+                            <div class="pull-left">
+                                <i class="fa fa-futbol-o"></i>
+                            </div>
+                            <div class="media-body">
+                                <h4 class="media-heading">3D modeling</h4>
+                                <p>3D modeling (i.e., three-dimensional modeling) is the process of creating three-dimensional digital models of objects or scenes using computer software. These models are commonly used in a variety of fields such as animation, gaming, movies, virtual reality (VR), augmented reality (AR), industrial design, architectural design, medical imaging, and more.</p>
+                            </div>
+                        </div>
+                    </div><!--/.col-md-4-->
+
+                    <div class="col-md-4 col-sm-6 wow fadeInUp" data-wow-duration="300ms" data-wow-delay="100ms">
+                        <div class="media service-box">
+                            <div class="pull-left">
+                                <i class="fa fa-compass"></i>
+                            </div>
+                            <div class="media-body">
+                                <h4 class="media-heading">“Engineering Around Us”</h4>
+                                <p>This regular activity aims to raise the awareness of the community members about the application of engineering in life. As an applied discipline, the application of engineering in life is obviously not to be ignored. From the ballpoint pens that students use every day to the airplanes they take when traveling, all of them contain the mysteries of engineering.</p>
+                            </div>
+                        </div>
+                    </div><!--/.col-md-4-->
+
+                    <div class="col-md-4 col-sm-6 wow fadeInUp" data-wow-duration="300ms" data-wow-delay="200ms">
+                        <div class="media service-box">
+                            <div class="pull-left">
+                                <i class="fa fa-database"></i>
+                            </div>
+                            <div class="media-body">
+                                <h4 class="media-heading">Short-term engineering projects</h4>
+                                <p>This regular activity is based on the PBL (Project Based Learning) activity in Physics for 10th and 11th grades. The purpose of this activity is to allow members to apply their engineering knowledge to solve real-life problems while improving their hands-on skills and engineering literacy.<br><br><br></p>
+                            </div>
+                        </div>
+                    </div><!--/.col-md-4-->
+                
+                    <div class="col-md-4 col-sm-6 wow fadeInUp" data-wow-duration="300ms" data-wow-delay="300ms">
+                        <div class="media service-box">
+                            <div class="pull-left">
+                                <i class="fa fa-bar-chart"></i>
+                            </div>
+                            <div class="media-body">
+                                <h4 class="media-heading">Reunion Activities</h4>
+                                <p>Organize a meeting with engineering professionals or a corporate (CSSC) visit to enhance the students' understanding of the actual working environment (911 Institute).We plan to organize a corporate visit, especially to the 911 Institute of China Shipbuilding Industry Corporation (CSSC).We have already contacted the relevant people and obtained the opportunity to visit the Institute.<br><br></p>
+                            </div>
+                        </div>
+                    </div><!--/.col-md-4-->
+
+                    <div class="col-md-4 col-sm-6 wow fadeInUp" data-wow-duration="300ms" data-wow-delay="400ms">
+                        <div class="media service-box">
+                            <div class="pull-left">
+                                <i class="fa fa-paper-plane-o"></i>
+                            </div>
+                            <div class="media-body">
+                                <h4 class="media-heading">Other activities</h4>
+                                <p>The Engineer hub will participate in large events on campus whenever possible. In this year's trial run, the Engineering Club participated in the Sino-French Cultural Week, introducing the structure of the Eiffel Tower and its role for wind protection with the help of their own 3d printed model of the Eiffel Tower.<br><br><br><br><br></p>
+                            </div>
+                        </div>
+                    </div><!--/.col-md-4-->
+
+                    <div class="col-md-4 col-sm-6 wow fadeInUp" data-wow-duration="300ms" data-wow-delay="500ms">
+                        <div class="media service-box">
+                            <div class="pull-left">
+                                <i class="fa fa-bullseye"></i>
+                            </div>
+                            <div class="media-body">
+                                <h4 class="media-heading">Simulation software</h4>
+                                <p>We are sharing an engineering simulation software called Besiege (Siege) with the community during the semester. While this software would be considered by many to be a video game, it has a realistic physics engine that includes mechanics simulation, aerodynamics simulation with ocean simulation and an extremely high degree of freedom, making it ideal for use as an engineering simulation software.</p>
+                            </div>
+                        </div>
+                    </div><!--/.col-md-4-->
+                </div>
+            </div><!--/.row-->    
+        </div><!--/.container-->
+    </section><!--/#services-->
+
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title wow fadeInDown">Long-term activities</h2>
+                <p class="wow fadeInDown">“Long-term Activities” is a comprehensive engineering club program that aims to enhance students' knowledge and hands-on abilities in the field of engineering, covering a wide range of areas such as 3D modeling, engineering around the world, short-term engineering projects, engineering simulation software, and group building activities. The activities are compactly designed, covering basic knowledge learning, hands-on practice, and linkage with other subject clubs, aiming at enabling students to not only master theories, but also improve their ability to solve real problems through practice.</p>
+            </div>
+
+            <div class="text-center">
+                <ul class="portfolio-filter">
+                    <li><a class="active" href="#" data-filter="*">All activities</a></li>
+                    <li><a href="#" data-filter=".designing">Competitions</a></li>
+                    <li><a href="#" data-filter=".mobile">Services</a></li>
+                    <li><a href="#" data-filter=".development">Coordination</a></li>
+                </ul><!--/#portfolio-filter-->
+            </div>
+
+            <div class="portfolio-items">
+                <div class="portfolio-item designing">
+                    <div class="portfolio-item-inner">
+                        <img class="img-responsive" src="../static/images/portfolio/01.jpg" alt="">
+                        <div class="portfolio-info">
+                            <h3>The Conrad challenge</h3>
+
+                            <a class="preview" href="../static/images/portfolio/01.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div><!--/.portfolio-item-->
+
+                <div class="portfolio-item mobile">
+                    <div class="portfolio-item-inner">
+                        <img class="img-responsive" src="../static/images/portfolio/02.jpg" alt="">
+                        <div class="portfolio-info">
+                            <h3>School facilities Improvement Project</h3>
+{#                             Some description..#}
+                            <a class="preview" href="../static/images/portfolio/02.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div><!--/.portfolio-item-->
+
+                <div class="portfolio-item development">
+                    <div class="portfolio-item-inner">
+                        <img class="img-responsive" src="../static/images/portfolio/03.jpg" alt="">
+                        <div class="portfolio-info">
+                            <h3>Coordination with computerization</h3>
+{#                             Some description..#}
+                            <a class="preview" href="../static/images/portfolio/03.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div><!--/.portfolio-item-->
+
+{#                <div class="portfolio-item mobile">#}
+{#                    <div class="portfolio-item-inner">#}
+{#                        <img class="img-responsive" src="../static/images/portfolio/04.jpg" alt="">#}
+{#                        <div class="portfolio-info">#}
+{#                            <h3>Project Name</h3>#}
+{#                            Some description..#}
+{#                            <a class="preview" href="../static/images/portfolio/04.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div><!--/.portfolio-item-->#}
+{##}
+{#                <div class="portfolio-item designing development">#}
+{#                    <div class="portfolio-item-inner">#}
+{#                        <img class="img-responsive" src="../static/images/portfolio/05.jpg" alt="">#}
+{#                        <div class="portfolio-info">#}
+{#                            <h3>Project Name</h3>#}
+{#                             Some description..#}
+{#                            <a class="preview" href="../static/images/portfolio/05.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div><!--/.portfolio-item-->#}
+{##}
+{#                <div class="portfolio-item mobile">#}
+{#                    <div class="portfolio-item-inner">#}
+{#                        <img class="img-responsive" src="../static/images/portfolio/06.jpg" alt="">#}
+{#                        <div class="portfolio-info">#}
+{#                            <h3>Project Name</h3>#}
+{#                             Some description..#}
+{#                            <a class="preview" href="../static/images/portfolio/06.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div><!--/.portfolio-item-->#}
+{##}
+{#                <div class="portfolio-item designing development">#}
+{#                    <div class="portfolio-item-inner">#}
+{#                        <img class="img-responsive" src="../static/images/portfolio/07.jpg" alt="">#}
+{#                        <div class="portfolio-info">#}
+{#                            <h3>Project Name</h3>#}
+{#                             Some description..#}
+{#                            <a class="preview" href="../static/images/portfolio/07.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div><!--/.portfolio-item-->#}
+{##}
+{#                <div class="portfolio-item mobile">#}
+{#                    <div class="portfolio-item-inner">#}
+{#                        <img class="img-responsive" src="../static/images/portfolio/08.jpg" alt="">#}
+{#                        <div class="portfolio-info">#}
+{#                            <h3>Project Name</h3>#}
+{#                             Some description..#}
+{#                            <a class="preview" href="../static/images/portfolio/08.jpg" rel="prettyPhoto"><i class="fa fa-eye"></i></a>#}
+{#                        </div>#}
+{#                    </div>#}
+{#                </div><!--/.portfolio-item-->#}
+            </div>
+        </div><!--/.container-->
+    </section><!--/#portfolio-->
+
+   
+   
+    <section id="our-team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title wow fadeInDown" id="click">Our team</h2>
+{#                <p class="wow fadeInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget risus vitae massa <br> semper aliquam quis mattis quam.</p>#}
+            </div>
+			
+			 	
+            <div class="row text-center">
+                <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div class="team-member wow fadeInUp" data-wow-duration="400ms" data-wow-delay="0ms">
+                            <img class="img-responsive" src="../static/images/team/01.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section><!--/#our-team-->
+
+
+    <section id="business-stats">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title wow fadeInDown">The Conrad Challenge</h2>
+                {# <p class="wow fadeInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget
+                risus vitae massa <br> semper aliquam quis mattis quam.</p>#}
+            </div>
+
+            <div class="row">
+                <div class="col-sm-6 wow fadeInLeft">
+                    <img class="img-responsive" src="../static/images/conrad.png" alt="">
+                </div>
+
+                <div class="col-sm-6 wow fadeInRight">
+                    <h3 class="column-title">The Conrad Challenge</h3>
+<p>Our product, the Betaboost, is a modular product that powers manual wheelchairs electrically. Essentially, the Betaboost consists of two brushed motors with rubber wheels that can be fitted to most manual wheelchairs on the market and power the rear wheels. This design effectively gets round problems with both manual and electrical wheelchairs, as well as outcompeting similar products in terms of cost, convenience, and portability.</p>
+                    {# <p>Nulla eu neque commodo, dapibus dolor eget, dictum arcu. In nec purus eu tellus consequat
+                    ultricies. Donec feugiat tempor turpis, rutrum sagittis mi venenatis at. Sed molestie lorem a
+                    blandit congue. Ut pellentesque odio quis leo volutpat, vitae vulputate felis condimentum. </p>#}
+
+                    {# <p>Praesent vulputate fermentum lorem, id rhoncus sem vehicula eu. Quisque ullamcorper, orci
+                    adipiscing auctor viverra, velit arcu malesuada metus, in volutpat tellus sem at justo.</p>#}
+
+
+                     <a class="btn btn-primary" href="/article/The%20Betaboost.html">Learn More</a>
+
+                </div>
+            </div>
+        </div>
+    </section><!--/#business-stats-->
+
+    <section id="pricing">
+    <div class="container">
+    <div class="scroll-container">
+                <div class="section-header">
+                <h2 class="section-title wow fadeInDown">Articles</h2>
+{#                <p class="wow fadeInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget risus vitae massa <br> semper aliquam quis mattis quam.</p>#}
+            </div>
+
+        <div class="article-list">
+            {% for article in articles %}
+                <div class="article-box">
+                    <a href="{{ url_for('article', filename=article) }}">{{ article }}</a>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section><!--/#pricing-->
+
+
+    <section id="contact-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title wow fadeInDown">Contact us</h2>
+{#                <p class="wow fadeInDown">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget risus vitae massa <br> semper aliquam quis mattis quam.</p>#}
+            </div>
+        </div>
+{#    </section><!--/#contact-us-->#}
+{##}
+{##}
+{#    <section id="contact">#}
+        
+        <div class="container">
+            <div class="container contact-info">
+                <div class="row">
+				  <div class="col-sm-4 col-md-4">
+                        <div class="contact-form">
+                            <h3>Detailed information</h3>
+
+                            <address>
+                              <strong>5-6p.m. every thursday</strong><br>
+                              Location: A203 <br>
+                              President: 11-6 Harry<br>
+{#                              <abbr title="Phone">P:</abbr> (123) 456-7890#}
+                            </address>
+					</div></div>
+{#                    <div class="col-sm-8 col-md-8">#}
+{#                        <div class="contact-form">#}
+{#                       #}
+{#                            <form id="main-contact-form" name="contact-form" method="post" action="#">#}
+{#                                <div class="form-group">#}
+{#                                    <input type="text" name="name" class="form-control" placeholder="Name" required>#}
+{#                                </div>#}
+{#                                <div class="form-group">#}
+{#                                    <input type="email" name="email" class="form-control" placeholder="Email" required>#}
+{#                                </div>#}
+{#                                <div class="form-group">#}
+{#                                    <input type="text" name="subject" class="form-control" placeholder="Subject" required>#}
+{#                                </div>#}
+{#                                <div class="form-group">#}
+{#                                    <textarea name="message" class="form-control" rows="8" placeholder="Message" required></textarea>#}
+{#                                </div>#}
+{#                                <button type="submit" class="btn btn-primary">Send Message</button>#}
+{#                            </form>#}
+{#                        </div>#}
+{#                    </div>#}
+                </div>
+            </div>
+        </div>   
+   </section><!--/#bottom-->
+
+    <footer id="footer">
+        <div class="container">
+            <div class="row">
+               
+                <div class="col-sm-6">
+			<strong>Website made by Jayson Wang</strong>
+{#                    <ul class="social-icons">#}
+{#                        <li><a href="#"><i class="fa fa-facebook"></i></a></li>#}
+{#                        <li><a href="#"><i class="fa fa-twitter"></i></a></li>#}
+{#                        <li><a href="#"><i class="fa fa-google-plus"></i></a></li>#}
+{#                        <li><a href="#"><i class="fa fa-linkedin"></i></a></li> #}
+{#                        <li><a href="#"><i class="fa fa-youtube"></i></a></li>#}
+{#                        <li><a href="#"><i class="fa fa-github"></i></a></li>#}
+{#                    </ul>#}
+                </div>
+            </div>
+        </div>
+    </footer><!--/#footer-->
+
+    <script src="../static/js/jquery.js"></script>
+    <script src="../static/js/bootstrap.min.js"></script>
+    <script src="../static/js/mousescroll.js"></script>
+    <script src="../static/js/smoothscroll.js"></script>
+    <script src="../static/js/jquery.prettyPhoto.js"></script>
+    <script src="../static/js/jquery.isotope.min.js"></script>
+    <script src="../static/js/jquery.inview.min.js"></script>
+    <script src="../static/js/wow.min.js"></script>
+    <script src="../static/js/custom-scripts.js"></script>
+
+<script>
+// fetch 请求来获取 JSON 数据
+fetch('./static/name.json')
+  .then(response => response.json()) // 解析 JSON
+  .then(data => {
+    console.log(data); // 打印解析后的 JSON 对象
+    // {#document.getElementById('a').innerText = JSON.stringify(data, null, 2); // 显示 JSON 内容#}
+
+    const items = data.id; // 确保 items 是一个数组
+    const searchTerm = "{{ name }}"; // 你想要搜索的名字
+
+    // 使用 includes 方法检查 searchTerm 是否在 items 数组中
+    const result = items.includes(searchTerm) ? 1 : 0;
+
+    // 显示或隐藏 "写" 按钮
+    if (result === 1) {
+      document.getElementById('write').style.display = 'none';
+      document.getElementById('add').style.display = 'block';
+      // {#document.getElementById('myElement').style.display = 'block'; // 显示我的元素#}
+    } else {
+      document.getElementById('write').style.display = 'none';
+      document.getElementById('add').style.display = 'block';
+      // {#document.getElementById('myElement').style.display = 'none'; // 隐藏我的元素#}
+    }
+  })
+  .catch(error => {
+    console.error('Error fetching data:', error);
+  });
+{#var clicks = 0#}
+{#document.getElementById("click").addEventListener("click", function() {#}
+{##}
+{#    clicks+=1#}
+{##}
+{##}
+
+{#if (clicks===10){#}
+{#    window.location.href='hello.html';#}
+
+
+</script>
+</body>
+</html>
